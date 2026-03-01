@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ODIN - Sign Up</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Left Side - Logo and Background -->
+      <div class="left-section">
+        <div class="logo-band">
+          <img src="assets/odin_logo.png" alt="ODIN Logo" class="odin-logo" />
+          <p class="photo-credit">QUẢNG HỢP</p>
+        </div>
+      </div>
+
+      <!-- Right Side - Sign Up Form -->
+      <div class="right-section">
+        <div class="right-top">
+          <div class="form-header">
+            <p class="intro-text">
+              This is not a real online service! You know you need something
+              <br>like this in your life to help you realize your deepest dreams.
+              <br>Sign up <em>now</em> to get started.
+            </p>
+            <p class="emphasis">You <em>know</em> you want to.</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Let's do this!</h3>
+          <form id="signupForm" class="signup-form">
+            <div class="form-group">
+              <div class="input-pair">
+                <div>
+                  <label for="firstName">FIRST NAME</label>
+                  <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    placeholder="Thor"
+                    required
+                  />
+                </div>
+                <div>
+                  <label for="lastName">LAST NAME</label>
+                  <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    placeholder="Odinson"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="input-pair">
+                <div>
+                  <label for="email">EMAIL</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+                <div>
+                  <label for="phone">PHONE NUMBER</label>
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="input-pair">
+                <div>
+                  <label for="password">PASSWORD</label>
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    required
+                  />
+                </div>
+                <div>
+                  <label for="confirm">CONFIRM PASSWORD</label>
+                  <input type="password" id="confirm" name="confirm" required />
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="right-bottom">
+          <button type="submit" form="signupForm" class="btn-create">
+            Create Account
+          </button>
+          <p class="login-link">
+            Already have an account? <a href="#">Log in</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
